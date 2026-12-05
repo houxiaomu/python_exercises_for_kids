@@ -136,6 +136,28 @@ Master string manipulation!
 
 ---
 
+## Data Exercises - LEVEL 2 START HERE!
+
+Finished everything above? Great! Now let's go deeper.
+You already know how to find the max - now let's build real data skills on top of it.
+No max(), sort() or sorted() allowed here - you build them yourself!
+
+| # | File | Topic | Difficulty |
+|---|------|-------|------------|
+| 00a | `00a_max_and_position.py` | Max and its position (tuple) | Very Easy |
+| 00b | `00b_second_largest.py` | Second largest number | Easy |
+| 00c | `00c_count_above_average.py` | Count numbers above average | Easy |
+| 00d | `00d_running_total.py` | Running total | Easy |
+| 01 | `01_longest_streak.py` | Longest rising streak | Medium |
+| 02 | `02_top_three.py` | Top 3 numbers (no sorting) | Medium |
+| 03 | `03_merge_sorted.py` | Merge two sorted lists | Medium |
+| 04 | `04_bubble_sort.py` | Build your own sort! | Medium |
+| 05 | `05_binary_search.py` | Binary search | Hard |
+
+**Checkpoint:** Can you solve `05_binary_search.py`? Then you are ready for the next level!
+
+---
+
 ## Recommended Learning Path
 
 1. **Start with List Exercises** - Learn basic loops and lists
@@ -144,6 +166,7 @@ Master string manipulation!
 4. **Have fun with Pattern Exercises** - Visual programming!
 5. **Play with Game Exercises** - Apply what you learned
 6. **Challenge yourself with Array & String** - Advanced topics
+7. **Level 2: Data Exercises** - Think like a programmer: track, compare, sort, search
 
 ---
 
