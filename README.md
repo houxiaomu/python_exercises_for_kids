@@ -154,7 +154,137 @@ No max(), sort() or sorted() allowed here - you build them yourself!
 | 04 | `04_bubble_sort.py` | Build your own sort! | Medium |
 | 05 | `05_binary_search.py` | Binary search | Hard |
 
-**Checkpoint:** Can you solve `05_binary_search.py`? Then you are ready for the next level!
+**Checkpoint:** Can you solve `05_binary_search.py`? Then you are ready for Dict Exercises!
+
+---
+
+## Dict Exercises (Level 2)
+
+Dictionaries and sets - look things up FAST!
+
+| # | File | Topic | Difficulty |
+|---|------|-------|------------|
+| 00a | `00a_phone_lookup.py` | Look up a key safely | Very Easy |
+| 00b | `00b_count_letters.py` | Count letters | Easy |
+| 00c | `00c_invert_dict.py` | Swap keys and values | Easy |
+| 01 | `01_group_by_first_letter.py` | Dictionary of lists | Medium |
+| 02 | `02_top_scorer.py` | Find the max in a dictionary | Easy |
+| 03 | `03_common_elements.py` | Meet the set | Easy |
+| 04 | `04_two_sum.py` | Use a dictionary to go faster | Medium |
+| 05 | `05_inventory.py` | Shop inventory: add, sell, remove | Medium |
+| 06 | `06_group_anagrams.py` | Group anagrams | Hard |
+
+**Checkpoint:** `06_group_anagrams.py`
+
+---
+
+## Records Exercises (Level 2)
+
+Real data is a table: a list of dictionaries. From `02` on, you may use `sorted()` and `max()`!
+
+| # | File | Topic | Difficulty |
+|---|------|-------|------------|
+| 00a | `00a_get_names.py` | Read a column from a table | Very Easy |
+| 00b | `00b_best_student.py` | Find the best row | Easy |
+| 00c | `00c_passed_students.py` | Filter rows | Easy |
+| 01 | `01_average_by_class.py` | Average for each group | Medium |
+| 02 | `02_sort_by_score.py` | `sorted()` with a key function | Medium |
+| 03 | `03_count_by_grade.py` | Count by category | Medium |
+| 04 | `04_class_report.py` | Build a full report | Hard |
+
+**Checkpoint:** `04_class_report.py`
+
+---
+
+## Class Exercises (Level 2)
+
+Make your own objects! Then build a Stack and a Queue and use them.
+
+| # | File | Topic | Difficulty |
+|---|------|-------|------------|
+| 00a | `00a_dog.py` | Your first class | Very Easy |
+| 00b | `00b_rectangle.py` | Methods that calculate | Very Easy |
+| 00c | `00c_click_counter.py` | Objects that remember | Easy |
+| 01 | `01_bank_account.py` | Rules inside a class | Medium |
+| 02 | `02_point.py` | Objects working together | Medium |
+| 03 | `03_stack.py` | Build a stack | Medium |
+| 04 | `04_balanced_brackets.py` | Use a stack: check brackets | Medium |
+| 05 | `05_queue.py` | Build a queue | Medium |
+| 06 | `06_hot_potato.py` | Use a queue: hot potato game | Hard |
+
+**Checkpoint:** `06_hot_potato.py`
+
+---
+
+## Linked List Exercises (Level 2)
+
+Nodes that point to the next node - like a treasure hunt!
+
+| # | File | Topic | Difficulty |
+|---|------|-------|------------|
+| 00a | `00a_print_list.py` | Meet the linked list | Very Easy |
+| 00b | `00b_length.py` | Count the nodes | Very Easy |
+| 00c | `00c_total.py` | Add up the values | Very Easy |
+| 00d | `00d_find_max.py` | Find the max | Easy |
+| 01 | `01_contains.py` | Search for a value | Easy |
+| 02 | `02_insert.py` | Add at the front and back | Medium |
+| 03 | `03_delete_value.py` | Delete a node | Medium |
+| 04 | `04_find_middle.py` | Tortoise and hare | Medium |
+| 05 | `05_reverse.py` | Reverse the arrows | Hard |
+| 06 | `06_merge_sorted.py` | Merge two sorted lists | Hard |
+
+**Checkpoint:** `05_reverse.py`
+
+---
+
+## Recursion Exercises (Level 2)
+
+Functions that call themselves. The tests check that you really use recursion!
+
+| # | File | Topic | Difficulty |
+|---|------|-------|------------|
+| 00a | `00a_countdown.py` | Your first recursion | Easy |
+| 00b | `00b_sum_to.py` | Sum 1 to n | Easy |
+| 00c | `00c_power.py` | Power | Easy |
+| 01 | `01_sum_list.py` | First + the rest | Medium |
+| 02 | `02_reverse_string.py` | Reverse a string | Medium |
+| 03 | `03_find_max.py` | Find the max, recursively | Medium |
+| 04 | `04_flatten.py` | Lists inside lists | Hard |
+| 05 | `05_linked_list_recursion.py` | Linked lists, recursively | Medium |
+
+**Checkpoint:** `05_linked_list_recursion.py` - then you're ready for trees!
+
+---
+
+## Tree Exercises (Level 2)
+
+Every node has a left and a right child. Use `show_tree()` to see your tree!
+
+| # | File | Topic | Difficulty |
+|---|------|-------|------------|
+| 00a | `00a_count_nodes.py` | Meet the tree | Easy |
+| 00b | `00b_tree_sum.py` | Add up a tree | Easy |
+| 00c | `00c_tree_max.py` | Find the max in a tree | Easy |
+| 01 | `01_height.py` | How tall is the tree? | Medium |
+| 02 | `02_count_leaves.py` | Count the leaves | Medium |
+| 03 | `03_traversals.py` | Preorder, inorder, postorder | Medium |
+| 04 | `04_bst_search.py` | Binary search tree: search | Medium |
+| 05 | `05_bst_insert.py` | Binary search tree: insert | Hard |
+| 06 | `06_level_order.py` | Level by level | Hard |
+
+**Checkpoint:** `05_bst_insert.py`
+
+---
+
+## Project Exercises (Level 2 Final!)
+
+Bigger problems that use everything you learned.
+
+| # | File | Topic | Difficulty |
+|---|------|-------|------------|
+| 01 | `01_grade_book.py` | Grade book class | Hard |
+| 02 | `02_top_words.py` | Most common words in a story | Hard |
+| 03 | `03_maze.py` | Shortest way out of a maze | Hard |
 
 ---
 
@@ -167,6 +297,16 @@ No max(), sort() or sorted() allowed here - you build them yourself!
 5. **Play with Game Exercises** - Apply what you learned
 6. **Challenge yourself with Array & String** - Advanced topics
 7. **Level 2: Data Exercises** - Think like a programmer: track, compare, sort, search
+8. **Dict Exercises** - Dictionaries and sets
+9. **Records Exercises** - Work with tables of real data
+10. **Class Exercises** - Build your own objects, a Stack and a Queue
+11. **Linked List Exercises** - Your first "pointer" data structure
+12. **Recursion Exercises** - Functions that call themselves
+13. **Tree Exercises** - Trees and binary search trees
+14. **Project Exercises** - Put it all together!
+
+Notice how "find the max" comes back in almost every Level 2 section?
+Same idea, new kind of data. That's the secret of data structures!
 
 ---
 
