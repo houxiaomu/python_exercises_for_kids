@@ -28,7 +28,8 @@ THE IDEA: SPREAD OUT LIKE WATER (this is called "breadth-first search")
 Pour water on S. Each second, it spreads ONE step in every open direction.
 The first moment the water touches E, that's the shortest path!
 
-This is exactly level-order from tree_exercises/06_level_order.py:
+It's the same "level by level" idea as tree_exercises/06_level_order.py
+and grid_exercises/05_fire_spreads.py:
 first everything 1 step away, then everything 2 steps away, and so on.
 And just like there, a QUEUE keeps things in the right order.
 
