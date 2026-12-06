@@ -32,7 +32,8 @@ def repeat_string(s, n):
     # YOUR CODE HERE
     # DO NOT use s * n!
     result = ""
-
+    for i in range(n):
+        result += s
     return result
 
 

@@ -31,7 +31,10 @@ def count_vowels(s):
     """
     # YOUR CODE HERE
     count = 0
-
+    s.lower
+    for a in s:
+        if a == "a" or a == "e" or a == "i" or a == "o" or a == "u":
+            count += 1
     return count
 
 

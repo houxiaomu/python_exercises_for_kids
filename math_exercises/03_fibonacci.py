@@ -31,9 +31,17 @@ def fibonacci(n):
     # YOUR CODE HERE
     if n <= 0:
         return []
+    firstnum = 0
+    secondnum = 0
 
+    hi = 0
     result = []
-
+    result.append(0)
+    result.append(1)
+    for i in range(n):
+        hi = i + 1
+        firstnum = result[i]
+        secondnum = result[hi]
     return result
 
 

@@ -38,18 +38,20 @@ HINT:
 class ClickCounter:
     def __init__(self):
         # YOUR CODE HERE
+        self.count = 0
         pass
 
     def click(self):
         # YOUR CODE HERE
-        pass
+        self.count += 1
 
     def get_count(self):
         # YOUR CODE HERE
-        pass
+        return self.count
 
     def reset(self):
         # YOUR CODE HERE
+        self.count = 0
         pass
 
 

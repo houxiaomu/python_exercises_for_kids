@@ -30,7 +30,9 @@ def is_in_list(numbers, target):
     """
     # YOUR CODE HERE
     # DO NOT use 'in'! (like: target in numbers)
-
+    for i in range(len(numbers)):
+        if numbers[i] == target:
+            return True
     return False
 
 

@@ -34,7 +34,12 @@ def count_each(numbers):
     """
     # YOUR CODE HERE
     counts = {}
-
+    count = 0
+    for i in range(len(numbers)):
+        if numbers[i] in counts:
+            counts[numbers[i]] += 1
+        else:
+            counts[numbers[i]] = 1
     return counts
 
 

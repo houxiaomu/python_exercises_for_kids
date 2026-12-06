@@ -33,7 +33,14 @@ def fizzbuzz(n):
         "FizzBuzz", "Fizz", "Buzz", or the number as a string
     """
     # YOUR CODE HERE
-    return ""
+    if n % 3 == 0 and n % 5 == 0:
+        return "FizzBuzz"
+    elif n % 3 == 0:
+        return "Fizz"
+    elif n % 5 == 0:
+        return "Buzz"
+    else:
+        return str(n)
 
 
 # ============ TEST CODE (DO NOT MODIFY) ============

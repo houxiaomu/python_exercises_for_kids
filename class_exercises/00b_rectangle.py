@@ -30,19 +30,21 @@ HINT:
 class Rectangle:
     def __init__(self, width, height):
         # YOUR CODE HERE
+        self.width = width
+        self.height = height
         pass
 
     def area(self):
         # YOUR CODE HERE
-        pass
+        return self.width * self.height
 
     def perimeter(self):
         # YOUR CODE HERE
-        pass
+        return (self.height + self.width) * 2
 
     def is_square(self):
         # YOUR CODE HERE
-        pass
+        return self.width == self.height
 
 
 # ============ TEST CODE (DO NOT MODIFY) ============

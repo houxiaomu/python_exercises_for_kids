@@ -38,7 +38,17 @@ def longest_streak(numbers):
         The length of the longest rising streak
     """
     # YOUR CODE HERE
+    before = 0
     longest = 0
+    current = 0
+    for i in numbers:
+        if i > before:
+            current = current + 1
+        else:
+            current = 1
+        before = i
+        if current > longest:
+            longest = current
 
     return longest
 

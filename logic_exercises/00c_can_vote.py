@@ -26,6 +26,8 @@ def can_vote(age):
         True if can vote (18+), False otherwise
     """
     # YOUR CODE HERE
+    if age >= 18:
+        return True
     return False
 
 

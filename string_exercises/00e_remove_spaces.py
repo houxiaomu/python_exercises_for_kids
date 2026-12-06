@@ -29,7 +29,9 @@ def remove_spaces(s):
     """
     # YOUR CODE HERE
     result = ""
-
+    for a in s:
+        if a != " ":
+            result += a
     return result
 
 

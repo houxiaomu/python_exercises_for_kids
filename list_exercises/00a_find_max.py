@@ -30,7 +30,11 @@ def find_max(numbers):
     # YOUR CODE HERE
     # DO NOT use max()!
     largest = None
-
+    for i in range(len(numbers)):
+        if i == 0:
+            largest = numbers[i]
+        elif largest < numbers[i]:
+            largest = numbers[i]
     return largest
 
 

@@ -32,7 +32,22 @@ def triangle_type(a, b, c):
         "equilateral", "isosceles", "scalene", or "invalid"
     """
     # YOUR CODE HERE
-    return ""
+    if a > b:
+        a, b = b,a
+    if b > c:
+        b, c = c, b
+    if a > b:
+        a, b = b, a
+    if a + b <= c:
+        return "invalid"
+    if a == 0 or b == 0 or c == 0:
+        return "invalid"
+    if a == b and b == c:
+        return "equilateral"
+    if a == b:
+        return "isosceles"
+    return "scalene"
+
 
 
 # ============ TEST CODE (DO NOT MODIFY) ============

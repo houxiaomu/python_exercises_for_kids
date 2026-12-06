@@ -1,3 +1,4 @@
+import math
 """
 === Exercise 02: Top Three ===
 
@@ -44,9 +45,20 @@ def top_three(numbers):
     """
     # YOUR CODE HERE
     # DO NOT use max(), sort() or sorted()!
-    first = None
-    second = None
-    third = None
+    first = -math.inf
+    second = -math.inf
+    third = -math.inf
+    for i in numbers:
+        if i > first:
+            third = second
+            second = first
+            first = i
+        elif i > second:
+            third = second
+            second = i
+        elif i > third:
+            third = i
+
 
     return [first, second, third]
 

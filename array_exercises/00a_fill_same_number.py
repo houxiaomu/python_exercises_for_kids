@@ -30,6 +30,13 @@ def fill_same(n=5, value=0):
     """
     # YOUR CODE HERE
     grid = []
+    for i in range(n):
+        row = []
+        for j in range(n):
+            row.append(value)
+
+        grid.append(row)
+
 
     return grid
 

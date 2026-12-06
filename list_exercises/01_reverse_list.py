@@ -33,8 +33,9 @@ def reverse_list(items):
     # YOUR CODE HERE
     # DO NOT use .reverse() or [::-1]!
     result = []
-
-    return result
+    for i in range(int(len(items) / 2)):
+        items[-i - 1], items[i] = items[i], items[-i - 1]
+    return items
 
 
 # ============ TEST CODE (DO NOT MODIFY) ============

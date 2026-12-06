@@ -30,7 +30,20 @@ def fill_checkerboard(n=5):
     """
     # YOUR CODE HERE
     grid = []
-
+    for i in range(n):
+        row = []
+        for j in range(n):
+            if i % 2 == 0:
+                if j % 2 == 0:
+                    row.append(0)
+                else:
+                    row.append(1)
+            else:
+                if j % 2 == 0:
+                    row.append(0)
+                else:
+                    row.append(1)
+        grid.append(row)
     return grid
 
 

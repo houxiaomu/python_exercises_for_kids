@@ -30,8 +30,9 @@ def first_and_last(s):
         A new string with first and last characters
     """
     # YOUR CODE HERE
-
-    return ""
+    if s == "":
+        return ""
+    return s[0] + s[-1]
 
 
 # ============ TEST CODE (DO NOT MODIFY) ============

@@ -35,6 +35,8 @@ def print_right_triangle(n):
     """
     # YOUR CODE HERE
     pass
+    for i in range(n):
+        print("*" *  (i + 1))
 
 
 # ============ TEST CODE (DO NOT MODIFY) ============

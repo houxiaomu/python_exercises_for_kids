@@ -29,6 +29,8 @@ def is_even(n):
         True if even, False if odd
     """
     # YOUR CODE HERE
+    if n % 2 == 0:
+        return True
     return False
 
 

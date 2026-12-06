@@ -32,6 +32,8 @@ def print_square(n):
         None (just prints)
     """
     # YOUR CODE HERE
+    for i in range(n):
+        print("*" * n)
     pass
 
 

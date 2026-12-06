@@ -32,6 +32,14 @@ def get_season(month):
         "Spring", "Summer", "Fall", or "Winter"
     """
     # YOUR CODE HERE
+    if month in [4, 5, 3]:
+        return "Spring"
+    elif month in [6, 7, 8]:
+        return "Summer"
+    elif month in [9, 10, 11]:
+        return "Fall"
+    elif month in [12, 1, 2]:
+        return "Winter"
     return ""
 
 

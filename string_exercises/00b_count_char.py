@@ -30,6 +30,9 @@ def count_char(s, char):
     """
     # YOUR CODE HERE
     count = 0
+    for a in s:
+        if a == char:
+            count += 1
 
     return count
 

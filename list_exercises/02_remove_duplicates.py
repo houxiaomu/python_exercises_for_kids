@@ -33,7 +33,9 @@ def remove_duplicates(numbers):
     # YOUR CODE HERE
     # DO NOT use set()!
     result = []
-
+    for i in range(len(numbers)):
+        if numbers[i] not in result:
+            result.append(numbers[i])
     return result
 
 

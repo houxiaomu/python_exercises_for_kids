@@ -31,6 +31,22 @@ def is_palindrome(s):
     """
     # YOUR CODE HERE
     # Step 1: Remove spaces and convert to lowercase
+    s = s.lower()
+    
+    nospaces = ""
+    reversed = ""
+    for a in s:
+        if a != " ":
+            nospaces += a
+    for i in range(len(nospaces)):
+        reversed += nospaces[-1 - i]
+    print(reversed)
+    print(nospaces)
+    if reversed == nospaces:
+        return True
+    else:
+        return False
+
 
     # Step 2: Check if it equals its reverse
 

@@ -29,7 +29,13 @@ def fill_rows(n=5):
     """
     # YOUR CODE HERE
     grid = []
-
+    number = 0
+    for i in range(n):
+        row = []
+        for j in range(n):
+            row.append(number)
+            number += 1
+        grid.append(row)
     return grid
 
 

@@ -31,7 +31,8 @@ def sum_list(numbers):
     # YOUR CODE HERE
     # DO NOT use sum()!
     total = 0
-
+    for i in range(len(numbers)):
+        total = total + numbers[i]
     return total
 
 

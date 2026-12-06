@@ -38,6 +38,11 @@ def print_diamond(n):
         None (just prints)
     """
     # YOUR CODE HERE
+    for i in range(n * 2 - 1):
+        if i <= n:
+            print((" " * n - i -1) + ("*" * i * 2 + 1) + (" " * n - i -1))
+        else:
+            print((" " * i + 1) + ("*" * 2 * (4 - i) + 1) + (" " * i + 1))
     pass
 
 

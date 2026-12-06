@@ -31,7 +31,17 @@ def is_prime(n):
         True if prime, False otherwise
     """
     # YOUR CODE HERE
-    return False
+    if n <= 1:
+        return False
+    for i in range(n):
+        if n == i + 2:
+            break
+        if n % (i + 2) == 0:
+            return False
+
+
+
+    return True
 
 
 # ============ TEST CODE (DO NOT MODIFY) ============

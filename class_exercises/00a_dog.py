@@ -42,15 +42,19 @@ class Dog:
     def __init__(self, name, age):
         # YOUR CODE HERE
         # save name and age on self
+        self.name = name
+        self.age = age
         pass
 
     def bark(self):
         # YOUR CODE HERE
-        pass
+        return f"Woof! I am {self.name}"
+
 
     def human_years(self):
         # YOUR CODE HERE
-        pass
+        return self.age * 7
+
 
 
 # ============ TEST CODE (DO NOT MODIFY) ============

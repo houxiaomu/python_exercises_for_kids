@@ -29,10 +29,14 @@ def sum_digits(n):
     """
     # YOUR CODE HERE
     total = 0
-
+    string = str(n)
+    arr = []
+    for i in range(len(string)):
+        arr.append(string[-1])
+        string = string [:-1]
+    for j in range(len(arr)):
+        total = total + int(arr[j])
     return total
-
-
 # ============ TEST CODE (DO NOT MODIFY) ============
 def run_tests():
     print("Testing sum_digits()...")

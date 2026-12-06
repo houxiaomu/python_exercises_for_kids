@@ -31,7 +31,9 @@ def find_index(numbers, target):
     """
     # YOUR CODE HERE
     # DO NOT use .index()!
-
+    for i in range(len(numbers)):
+        if numbers[i] == target:
+            return i
     return -1
 
 

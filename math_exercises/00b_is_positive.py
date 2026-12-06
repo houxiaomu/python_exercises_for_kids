@@ -29,7 +29,13 @@ def check_sign(n):
         "positive", "negative", or "zero"
     """
     # YOUR CODE HERE
-    return ""
+    if n <= 0:
+        return "negative"
+    else:
+        if n >= 0:
+            return "positive"
+        else:
+            return "zero"
 
 
 # ============ TEST CODE (DO NOT MODIFY) ============

@@ -32,6 +32,13 @@ def gcd(a, b):
         The GCD of a and b
     """
     # YOUR CODE HERE
+    factor = 1
+    for i in range (min(a, b)):
+        if a % (i + 1) == 0:
+            if b % (i + 1) == 0:
+                factor = i + 1
+    return factor
+
     return 1
 
 

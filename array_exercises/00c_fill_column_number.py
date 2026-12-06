@@ -29,6 +29,11 @@ def fill_column_number(n=5):
     """
     # YOUR CODE HERE
     grid = []
+    for i in range(n):
+        row = []
+        for j in range (n):
+            row.append(j)
+        grid.append(row)
 
     return grid
 

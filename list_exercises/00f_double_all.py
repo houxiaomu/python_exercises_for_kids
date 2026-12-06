@@ -30,7 +30,8 @@ def double_all(numbers):
     """
     # YOUR CODE HERE
     result = []
-
+    for i in range(len(numbers)):
+        result.append(numbers[i] * 2)
     return result
 
 

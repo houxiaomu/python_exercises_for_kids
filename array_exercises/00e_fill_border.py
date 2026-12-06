@@ -33,6 +33,15 @@ def fill_border(n=5):
     # YOUR CODE HERE
     grid = []
 
+    for i in range(n):
+        row = []
+        for j in range(n):
+            if i == 0 or i == (n - 1) or j == (n - 1) or j ==0:
+                row.append(1)
+            else:
+                row.append(0)
+        grid.append(row)
+
     return grid
 
 

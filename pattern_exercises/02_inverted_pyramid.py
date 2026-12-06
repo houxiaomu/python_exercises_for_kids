@@ -34,6 +34,8 @@ def print_inverted_pyramid(n):
         None (just prints)
     """
     # YOUR CODE HERE
+    for i in range(n):
+        print(" " * i + "*" * (2 * n - 2 * i - 1))
     pass
 
 

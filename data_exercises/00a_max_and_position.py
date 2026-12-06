@@ -38,9 +38,12 @@ def max_and_position(numbers):
     """
     # YOUR CODE HERE
     # DO NOT use max() or .index()!
-    largest = None
-    position = None
-
+    largest = numbers[0]
+    position = 0
+    for i in range(len(numbers)):
+        if numbers[i] > largest:
+            largest = numbers[i]
+            position = i
     return (largest, position)
 
 

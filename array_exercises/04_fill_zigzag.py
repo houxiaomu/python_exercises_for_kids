@@ -35,6 +35,20 @@ def fill_zigzag(n=5):
     """
     # YOUR CODE HERE
     grid = []
+    number = 0
+    for i in range(n):
+        row = []
+        if i % 2 == 0:
+            for j in range (n):
+                row.append(number)
+                number += 1
+        else:
+            number += n
+            for z in range (n):
+                row.append(number)
+                number -= 1
+            number -= n
+    grid.append(row)
 
     return grid
 

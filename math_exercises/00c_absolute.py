@@ -28,6 +28,12 @@ def absolute(n):
     """
     # YOUR CODE HERE
     # DO NOT use abs()!
+    if n <= 0:
+        n = n * -1
+        return n
+    else:
+        if n >= 0:
+            return n
     return 0
 
 

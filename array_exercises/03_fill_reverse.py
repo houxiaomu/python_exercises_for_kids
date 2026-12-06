@@ -29,7 +29,13 @@ def fill_reverse(n=5):
     """
     # YOUR CODE HERE
     grid = []
-
+    number = n * n - 1
+    for i in range(n):
+        row = []
+        for j in range(n):
+            row.append(number)
+            number -= 1
+        grid.append(row)
     return grid
 
 

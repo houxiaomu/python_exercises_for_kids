@@ -30,7 +30,8 @@ def string_length(s):
     # YOUR CODE HERE
     # DO NOT use len()!
     count = 0
-
+    for a in s:
+        count += 1
     return count
 
 

@@ -37,8 +37,11 @@ def running_total(numbers):
         A new list of running totals
     """
     # YOUR CODE HERE
+    total = 0
     result = []
-
+    for i in numbers:
+        total += i
+        result.append(total)
     return result
 
 

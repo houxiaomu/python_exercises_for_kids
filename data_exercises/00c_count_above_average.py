@@ -34,8 +34,18 @@ def count_above_average(numbers):
         How many numbers are bigger than the average
     """
     # YOUR CODE HERE
+    if len(numbers) == 0:
+        return 0
     count = 0
+    average = 0
+    for i in numbers:
+        average = average + i
 
+    average = average / len(numbers)
+
+    for j in numbers:
+        if j > average:
+            count += 1
     return count
 
 

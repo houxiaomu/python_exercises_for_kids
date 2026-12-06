@@ -34,8 +34,23 @@ def compress_string(s):
         return ""
 
     result = ""
-    current_char = s[0]
+    current_char = ""
     count = 1
+    for i in range(len(s)):
+        if current_char == s[i]:
+            count = count + 1
+            current_char = s[i]
+        else:
+            if result != "":
+                result += str(count)
+                result += s[i]
+                count = 1
+                current_char = s[i]
+            else:
+                result += s[0]
+                current_char = s [i]
+    if count != 0:
+        result += str(count)
 
     # Loop through the rest of the string (starting from index 1)
 

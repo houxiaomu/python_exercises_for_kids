@@ -42,12 +42,44 @@ def merge_sorted(list_a, list_b):
     # YOUR CODE HERE
     # DO NOT use sort() or sorted()!
     result = []
+    """
+    i = 0
+    j = 0
+    for i in list_a:
+        for j in list_b:
+            if i > j:
+                result.append(j)
+                continue
+            else:
+                result.append(i)
+                break
+
+    return result
+    """
+    result = []
     i = 0
     j = 0
 
+
+
+    if len(list_a) == 0 and len(list_b) == 0:
+        return result
+    while len(list_a) > 0 and len(list_b) > 0:
+        if len(list_a) == i or len(list_b) == j:
+            break
+        if list_a[i] > list_b[j]:
+            result.append(list_b[0])
+            list_b.pop(0)
+        else:
+            result.append(list_a[0])
+            list_a.pop(0)
+    if len(list_a) != 0:
+        for i in list_a:
+            result.append(i)
+    elif len(list_b) != 0:
+        for j in list_b:
+            result.append(j)
     return result
-
-
 # ============ TEST CODE (DO NOT MODIFY) ============
 def run_tests():
     print("Testing merge_sorted()...")

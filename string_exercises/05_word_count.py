@@ -32,7 +32,9 @@ def count_words(sentence):
     """
     # YOUR CODE HERE
     word_counts = {}
-
+    for i in range(len(sentence)):
+        if sentence[i] == " ":
+            word_counts.add(sentence[0:i])
     return word_counts
 
 

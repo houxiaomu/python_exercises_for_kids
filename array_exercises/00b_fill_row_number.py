@@ -27,10 +27,13 @@ def fill_row_number(n=5):
     Returns:
         A 2D list (list of lists)
     """
-    # YOUR CODE HERE
-    grid = []
-
-    return grid
+    result = []
+    for i in range (n):
+        row = []
+        for j in range (n):
+            row.append(i)
+        result.append(row)
+    return result
 
 
 # ============ TEST CODE (DO NOT MODIFY) ============

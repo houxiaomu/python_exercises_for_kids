@@ -42,19 +42,29 @@ because withdraw() always checks first. That keeps the money safe!
 class BankAccount:
     def __init__(self, owner, balance=0):
         # YOUR CODE HERE
+        self.owner = owner
+        self.balance = balance
         pass
 
     def deposit(self, amount):
         # YOUR CODE HERE
-        pass
+        if amount > 0:
+            self.balance += amount
+            return True
+        else:
+            return False
 
     def withdraw(self, amount):
         # YOUR CODE HERE
-        pass
+        if self.balance - amount >= 0 and amount > 0:
+            self.balance = self.balance - amount
+            return True
+        else:
+            return False
 
     def get_balance(self):
         # YOUR CODE HERE
-        pass
+        return self.balance
 
 
 # ============ TEST CODE (DO NOT MODIFY) ============

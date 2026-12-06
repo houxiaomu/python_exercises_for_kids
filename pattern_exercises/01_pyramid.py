@@ -34,6 +34,8 @@ def print_pyramid(n):
         None (just prints)
     """
     # YOUR CODE HERE
+    for i in range(n):
+        print(" " * (n - i - 1) + "*" * (i * 2 + 1) + " " * (n - i - 1))
     pass
 
 

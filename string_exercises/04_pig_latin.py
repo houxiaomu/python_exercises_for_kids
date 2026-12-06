@@ -34,14 +34,20 @@ def to_pig_latin(word):
     """
     # YOUR CODE HERE
     vowels = "aeiouAEIOU"
-
+    result = ""
     # Check if word is empty
     if len(word) == 0:
         return ""
-
+    if word[0] in vowels:
+        result += word
+        result += "way"
+    else:
+        result += word[1:]
+        result += word[0]
+        result += "ay"
     # Check if first letter is a vowel
 
-    return word
+    return result
 
 
 # ============ TEST CODE (DO NOT MODIFY) ============

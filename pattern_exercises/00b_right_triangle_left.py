@@ -35,6 +35,8 @@ def print_left_triangle(n):
         None (just prints)
     """
     # YOUR CODE HERE
+    for i in range(n):
+        print(" " * (n - i - 1) + "*" * (i + 1))
     pass
 
 

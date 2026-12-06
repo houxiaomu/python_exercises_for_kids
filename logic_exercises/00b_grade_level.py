@@ -34,6 +34,16 @@ def get_grade(score):
         A letter grade ("A", "B", "C", "D", or "F")
     """
     # YOUR CODE HERE
+    if score >= 90:
+        return "A"
+    elif score <= 89 and score >= 80:
+        return "B"
+    elif score <= 79 and score >= 70:
+        return "C"
+    elif score <= 69 and score >= 60:
+        return "D"
+    elif score <= 59 and score >= 0:
+        return "F"
     return ""
 
 

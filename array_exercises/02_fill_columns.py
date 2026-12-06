@@ -31,7 +31,11 @@ def fill_columns(n=5):
     # YOUR CODE HERE
     # Step 1: Create an empty n x n grid filled with 0
     grid = []
-
+    for i in range(n):
+        row = []
+        for j in range(n):
+            row.append(i + j * 5)
+        grid.append(row)
     # Step 2: Fill the grid column by column
 
     return grid

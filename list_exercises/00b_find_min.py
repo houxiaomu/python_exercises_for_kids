@@ -30,7 +30,11 @@ def find_min(numbers):
     # YOUR CODE HERE
     # DO NOT use min()!
     smallest = None
-
+    for i in range(len(numbers)):
+        if i == 0:
+            smallest = numbers[i]
+        elif smallest > numbers[i]:
+            smallest = numbers[i]
     return smallest
 
 

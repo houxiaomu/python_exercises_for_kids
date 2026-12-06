@@ -43,6 +43,16 @@ def get_quadrant(x, y):
         1, 2, 3, 4 for quadrants, or "axis" if on an axis
     """
     # YOUR CODE HERE
+    if x > 0 and y > 0:
+        return 1
+    elif x > 0 and y < 0:
+        return 4
+    elif x < 0 and y > 0:
+        return 2
+    elif x < 0 and y < 0:
+        return 3
+    else:
+        return "axis"
     return 0
 
 
