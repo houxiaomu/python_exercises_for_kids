@@ -2,6 +2,9 @@
 
 Welcome to your Python practice exercises! These exercises will help you learn programming step by step.
 
+**New here, or not sure what to do next?** Read the [Learning Path guide](LEARNING_PATH.md) first.
+It shows the order, the checkpoint for each stage, and what to do when you're stuck.
+
 ## How to Use
 
 1. Open any exercise file in PyCharm
@@ -276,6 +279,24 @@ Every node has a left and a right child. Use `show_tree()` to see your tree!
 
 ---
 
+## Grid Exercises (Level 2)
+
+Maps, mines, islands and fire! The bridge to the maze project.
+
+| # | File | Topic | Difficulty |
+|---|------|-------|------------|
+| 00a | `00a_in_bounds.py` | Is a square inside the grid? | Very Easy |
+| 00b | `00b_neighbors.py` | Up, down, left, right | Easy |
+| 01 | `01_mine_counter.py` | Count the mines around each square | Medium |
+| 02 | `02_flood_fill.py` | Paint bucket (recursion on a grid) | Medium |
+| 03 | `03_count_islands.py` | Count islands with a `seen` set | Medium |
+| 04 | `04_biggest_island.py` | Find the max - island sizes | Medium |
+| 05 | `05_fire_spreads.py` | Spread step by step (level by level) | Hard |
+
+**Checkpoint:** `05_fire_spreads.py` - then you're ready for the maze!
+
+---
+
 ## Project Exercises (Level 2 Final!)
 
 Bigger problems that use everything you learned.
@@ -288,7 +309,48 @@ Bigger problems that use everything you learned.
 
 ---
 
+## Program Exercises - LEVEL 3 START HERE!
+
+Real programs that people can use! `input()`, `while` loops, `random` and `try/except`.
+When all the tests pass, the program starts for real - play it!
+
+| # | File | Topic | Difficulty |
+|---|------|-------|------------|
+| 00a | `00a_hello_input.py` | Ask questions with `input()` | Very Easy |
+| 00b | `00b_add_until_done.py` | Keep asking until "done" | Easy |
+| 00c | `00c_ask_number.py` | Don't crash: `try/except` | Easy |
+| 01 | `01_guess_the_number.py` | Guess the number game | Medium |
+| 02 | `02_quiz.py` | Make a quiz | Medium |
+| 03 | `03_todo_list.py` | A to-do list app with commands | Medium |
+| 04 | `04_word_guess.py` | Guess the word game | Hard |
+
+**Checkpoint:** `03_todo_list.py`
+
+---
+
+## File Exercises (Level 3)
+
+Real data lives in files - and it's messy! Read, clean, join and report.
+The data files are in `file_exercises/data/`.
+
+| # | File | Topic | Difficulty |
+|---|------|-------|------------|
+| 00a | `00a_read_lines.py` | Read a text file | Very Easy |
+| 00b | `00b_write_lines.py` | Write a text file | Easy |
+| 00c | `00c_read_csv.py` | Read a CSV table | Easy |
+| 01 | `01_to_number.py` | Text to number, safely | Easy |
+| 02 | `02_clean_rows.py` | Clean up messy data | Medium |
+| 03 | `03_join_tables.py` | Join two tables | Medium |
+| 04 | `04_weather_report.py` | Weather report with missing days | Medium |
+| 05 | `05_report_pipeline.py` | Messy file to clean report | Hard |
+
+**Checkpoint:** `04_weather_report.py`
+
+---
+
 ## Recommended Learning Path
+
+See [LEARNING_PATH.md](LEARNING_PATH.md) for the full guide and a progress tracker.
 
 1. **Start with List Exercises** - Learn basic loops and lists
 2. **Try Math Exercises** - Practice calculations
@@ -303,7 +365,10 @@ Bigger problems that use everything you learned.
 11. **Linked List Exercises** - Your first "pointer" data structure
 12. **Recursion Exercises** - Functions that call themselves
 13. **Tree Exercises** - Trees and binary search trees
-14. **Project Exercises** - Put it all together!
+14. **Grid Exercises** - Maps, islands and spreading fire
+15. **Project Exercises** - Put it all together!
+16. **Level 3: Program Exercises** - Real programs and games people can play
+17. **File Exercises** - Read, clean and report on real data
 
 Notice how "find the max" comes back in almost every Level 2 section?
 Same idea, new kind of data. That's the secret of data structures!
